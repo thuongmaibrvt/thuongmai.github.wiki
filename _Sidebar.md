@@ -12,7 +12,7 @@
 
 <hr>
 
-<img src="https://wiki.thuongmai.blog/images/didong/didong-dau-goi-buoi.jpg" align="center" width="100%" height="300px" alt="thuong mai" />
+<img src="https://wiki.thuongmai.blog/images/didong/didong-dau-goi-buoi-sudung.jpg" align="center" width="100%" height="300px" alt="thuong mai" />
 <h3><a href="https://www.thuongmai.blog/dichvu/" target="_blank" title="thương mại">dịch vụ</a></h3>
 <p>Thời trang áo dài bà ba áo khoác quần tây jean short vớ da váy ngắn đầm ngủ dạ hội đồ lót ngủ legging bodysuit.</p>
 
