@@ -2,7 +2,7 @@
 
 <img src="https://wiki.thuongmai.blog/images/a/a8/Wikibadboy-acb.png" align="center" width="100%" height="250px" alt="thuong mai" />
 <h3><a href="https://wiki.thuongmai.blog/" target="_blank" title="thương mại">thương mại</a></h3>
-<p>Thương mại itvtbadboy phát triển bộ đôi bản đồ doanh nghiệp và google my map tiếp thị sản phẩm toàn cầu.</p>
+<p>Thương mại bách khoa toàn thư mediawiki nhanh nhẹ đảm bảo chiến lược quảng cáo chi phí 1111đ lâu dài.</p>
 
 <hr>
 
