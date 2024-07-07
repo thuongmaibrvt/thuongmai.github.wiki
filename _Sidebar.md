@@ -1,8 +1,8 @@
-<h2>itvtbadboy</h2>
+<h2>thương mại brvt</h2>
 
-<img src="https://wiki.thuongmai.blog/images/a/a8/Wikibadboy-acb.png" align="center" width="100%" height="250px" alt="thuong mai" />
-<h3><a href="https://www.thuongmai.blog/thuongmai/" target="_blank" title="thương mại">thương mại</a></h3>
-<p>Thương mại bách khoa toàn thư mediawiki nhanh nhẹ đảm bảo chiến lược quảng cáo chi phí 1111đ lâu dài.</p>
+<img src="https://wiki.thuongmai.blog/images/8/86/Cafe-itbadboy.jpg" align="center" width="100%" height="250px" alt="thuong mai itvtbadboy" />
+<h3><a href="https://www.itvtbadboy.io.vn/" target="_blank" title="thương mại itvtbadboy">itvtbadboy</a></h3>
+<p>Itvtbadboy chuyên viên an ninh mạng parrot bảo mật công nghệ điện toán đám mây, kỹ thuật lập trình tối ưu trang di động amp và bootstrap v4 đột phá hiệu ứng tiềm năng từ khóa thời trang dịch vụ bảo mật thương hiệu.</p>
 
 <hr>
 
