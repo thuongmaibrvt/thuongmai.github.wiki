@@ -23,3 +23,13 @@
 
 <img src="https://wiki.thuongmai.blog/images/9/92/Vay-ngan-satin-vang.jpg" align="center" width="100%" height="250px" alt="thuong mai linkedin" />
 <h3>thương mại <a href="https://sg.linkedin.com/showcase/thuongmai" target="_blank" title="thương mại linkedin">linkedin</a></h3>
+
+<hr>
+
+<img src="https://wiki.thuongmai.blog/images/6/6e/Bodysuit-satin-xam.jpg" align="center" width="100%" height="250px" alt="thuong mai slideshare" />
+<h3>thương mại <a href="https://www.slideshare.net/MrBadBoy" target="_blank" title="thương mại slideshare">slideshare</a></h3>
+
+<hr>
+
+<img src="https://wiki.thuongmai.blog/images/d/d1/Vo-da-luoi-trang.jpg" align="center" width="100%" height="250px" alt="thuong mai instagram" />
+<h3>thương mại <a href="https://www.instagram.com/khuongitvtbadboy8383" target="_blank" title="thương mại instagram">instagram</a></h3>
