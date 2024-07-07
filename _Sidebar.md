@@ -6,14 +6,14 @@
 
 <hr>
 
-<img src="https://wiki.thuongmai.blog/images/6/66/Ao-dai-satin-trang.jpg" align="center" width="100%" height="300px" alt="thoi trang" />
-<h3><a href="https://www.thuongmai.blog/thoitrang/" target="_blank" title="thời trang">thời trang</a></h3>
+<img src="https://wiki.thuongmai.blog/images/6/66/Ao-dai-satin-trang.jpg" align="center" width="100%" height="300px" alt="thuong mai pinterest" />
+<h3><a href="https://www.pinterest.com/itvtbadboy/thuongmai/" target="_blank" title="thương mại pinterest">pinterest</a></h3>
 <p>Thời trang áo dài áo bà ba áo khoác quần tây quần jean quần short vớ da váy ngắn đầm ngủ đầm dạ hội tiệc tùng đồ lót đồ ngủ legging bodysuit.</p>
 
 <hr>
 
-<img src="https://wiki.thuongmai.blog/images/8/85/Dau-goi-buoi-su-dung.jpg" align="center" width="100%" height="300px" alt="dich vu" />
-<h3><a href="https://www.thuongmai.blog/dichvu/" target="_blank" title="dịch vụ">dịch vụ</a></h3>
+<img src="https://wiki.thuongmai.blog/images/8/85/Dau-goi-buoi-su-dung.jpg" align="center" width="100%" height="300px" alt="thuong mai youtube" />
+<h3><a href="https://www.youtube.com/playlist?list=PL508lSlTVoJIFkLgHyQTfq6uYzjSCb9wx" target="_blank" title="thương mại youtube">youtube</a></h3>
 <p>Dịch vụ diệt mối siêu thị điện máy du lịch bất động sản quán chay bán lẻ thực phẩm mỹ phẩm làm đẹp linh kiện phụ kiện di động máy tính xách tay toàn quốc.</p>
 
 <hr>
