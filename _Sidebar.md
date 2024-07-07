@@ -33,3 +33,13 @@
 
 <img src="https://wiki.thuongmai.blog/images/d/d1/Vo-da-luoi-trang.jpg" align="center" width="100%" height="250px" alt="thuong mai instagram" />
 <h3>thương mại <a href="https://www.instagram.com/khuongitvtbadboy8383" target="_blank" title="thương mại instagram">instagram</a></h3>
+
+<hr>
+
+<img src="https://wiki.thuongmai.blog/images/1/1b/Legging-satin-xam.jpg" align="center" width="100%" height="250px" alt="thuong mai soundcloud" />
+<h3>thương mại <a href="https://soundcloud.com/khuongitvtbadboy" target="_blank" title="thương mại soundcloud">soundcloud</a></h3>
+
+<hr>
+
+<img src="https://wiki.thuongmai.blog/images/d/d8/Mat-kinh.jpg" align="center" width="100%" height="250px" alt="tin tuc thuong mai" />
+<h3><a href="https://news.google.com/publications/CAAqBwgKMNvklgsw3ouuAw?hl=vi-VN&gl=VN&ceid=VN:vi" target="_blank" title="tin tức thương mại">tin tức</a> thương mại</h3>
