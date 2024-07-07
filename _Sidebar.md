@@ -11,10 +11,15 @@
 
 <hr>
 
-<img src="https://wiki.thuongmai.blog/images/8/85/Dau-goi-buoi-su-dung.jpg" align="center" width="100%" height="300px" alt="thuong mai youtube" />
+<img src="https://wiki.thuongmai.blog/images/b/ba/Do-lot-satin-xanh.jpg" align="center" width="100%" height="300px" alt="thuong mai youtube" />
 <h3>thương mại <a href="https://www.youtube.com/playlist?list=PL508lSlTVoJIFkLgHyQTfq6uYzjSCb9wx" target="_blank" title="thương mại youtube">youtube</a></h3>
 
 <hr>
 
-<img src="https://wiki.thuongmai.blog/images/f/fd/Sinh-to-mit.jpg" align="center" width="100%" height="250px" alt="thuong mai facebook" />
+<img src="https://wiki.thuongmai.blog/images/8/8a/Do-ngu-satin-trang.jpg" align="center" width="100%" height="250px" alt="thuong mai facebook" />
 <h3>thương mại <a href="https://www.facebook.com/profile.php?id=100089607512698" target="_blank" title="thương mại facebook">facebook</a></h3>
+
+<hr>
+
+<img src="https://wiki.thuongmai.blog/images/9/92/Vay-ngan-satin-vang.jpg" align="center" width="100%" height="250px" alt="thuong mai linkedin" />
+<h3>thương mại <a href="https://sg.linkedin.com/showcase/thuongmai" target="_blank" title="thương mại linkedin">linkedin</a></h3>
